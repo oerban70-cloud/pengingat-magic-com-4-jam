@@ -1,5 +1,5 @@
 /*
- * Video YouTube (Short): (placeholder — link menyusul setelah tayang)
+ * Video YouTube (Short): https://youtube.com/shorts/lRGSVsvJQA8
  * Channel: Sagalana — https://www.youtube.com/@sagalana8347
  */
 /*
