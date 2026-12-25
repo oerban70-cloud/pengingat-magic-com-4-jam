@@ -17,7 +17,7 @@ terdengar bila kamu di rumah. Nasi yang sudah asam atau
 berlendir dibuang, jangan dipanaskan ulang untuk
 "menyelamatkannya".
 
-Video YouTube (Short): link menyusul setelah upload
+Video YouTube (Short): https://youtube.com/shorts/lRGSVsvJQA8
 Channel: Sagalana — https://www.youtube.com/@sagalana8347
 
 ## Skema
